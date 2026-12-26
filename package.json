@@ -19,7 +19,7 @@
   "dependencies": {
     "@nuxt/fonts": "^1.2.0",
     "@nuxt/icon": "^2.5.0",
-    "html-to-image": "^1.11.13",
+    "html-to-image": "^2.3.7",
     "lz-string": "^1.5.0",
     "nuxt": "^4.5.2",
     "rangi": "^2.2.0",
